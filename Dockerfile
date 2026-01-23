@@ -36,5 +36,8 @@ EXPOSE 8080
 # Environment variable for JVM options (optional, can be overridden)
 ENV JAVA_OPTS=""
 
+# Set active profile to 'aws'
+ENV SPRING_PROFILES_ACTIVE=aws
+
 # Run the application
 ENTRYPOINT ["sh", "-c", "java $JAVA_OPTS -jar app.jar"]
